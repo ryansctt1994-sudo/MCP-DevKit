@@ -50,6 +50,17 @@ except Exception as _shared_err:
     print(f'[quillan_audio] _shared warning: {_shared_err}', file=_sys.stderr)
 
 
+SESSION_DIR = Path(r"C:\02_QUILLAN\09 - Projects\mcp\quillan_audio\sessions")
+SESSION_DIR.mkdir(parents=True, exist_ok=True)
+
+MOOD_MAP = {
+    "tense": {"bpm": 132, "key": "D minor", "texture": "low pulse + high shimmer, sidechained noise"},
+    "cozy": {"bpm": 76, "key": "F major pentatonic", "texture": "felt piano + tape wow, soft room"},
+    "epic": {"bpm": 120, "key": "C minor -> Eb major lift", "texture": "taikos + ostinato strings + braam"},
+    "mysterious": {"bpm": 90, "key": "A dorian", "texture": "bowed glass + sub drops, long tails"},
+    "combat": {"bpm": 148, "key": "E phrygian", "texture": "double-kick + distorted bass, stingers on hit"},
+}
+
 # ─── 1. DESIGN CUE ──────────────────────────────────────────────────────────
 
 @mcp.tool()

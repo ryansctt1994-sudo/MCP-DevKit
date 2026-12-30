@@ -537,5 +537,5 @@ __all__ = [
     "dqro_resource_optimization", "qcrdm_reasoning_probability", "aqml_meta_learning",
     "qcie_tunneling_probability", "qics_entropy", "qssr_stability",
     "jqld_evolution_step", "dqso_swarm_sync", "qps_optimal_trajectory",
-    "run_all_formulas", "CANONICAL_ROSTER", "PRISM_VECTORS",
+    "run_all_formulas",
 ]
